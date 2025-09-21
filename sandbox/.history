@@ -1,0 +1,27 @@
+U3:  11.9%
+
+projects $ mem
+Memory Usage:
+Total:      16.0 GB
+Used:        8.5 GB ( 53.1%)
+Available:   7.5 GB
+
+projects $ ps
+Top 5 Processes (by CPU usage):
+PID      NAME                    CPU%
+----------------------------------------
+1234     chrome                   25.4%
+5678     python                   12.1%
+9012     code                      8.7%
+3456     firefox                   6.2%
+7890     notepad                   3.1%
+
+projects $ exit
+Goodbye!# Set up logging to see system monitoring logs
+python demo.py
+
+# Example log output:
+2025-09-21 15:30:15 - sysmon_logger - INFO - CPU command started with args: []
+2025-09-21 15:30:16 - sysmon_logger - INFO - CPU command finished: overall usage 15.2%
+2025-09-21 15:30:20 - sysmon_logger - INFO - Memory command started with args: []
+mem

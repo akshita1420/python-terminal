@@ -1,0 +1,13 @@
+# PyTerminal Requirements
+# Core dependencies for the sandbox-enabled terminal
+
+# No external dependencies required for core functionality
+# All functionality uses Python standard library:
+# - pathlib for path operations
+# - typing for type hints
+
+# Development dependencies
+pytest>=7.0.0
+
+# System monitoring
+psutil>=5.9.0
